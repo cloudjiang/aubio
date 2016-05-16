@@ -1,5 +1,7 @@
 #! /usr/bin/env python
 
+import utils.transport
+import utils.session
 from aubio import source, tempo
 from numpy import median, diff
 

@@ -47,3 +47,5 @@ dist/*.tar.gz
 # test sounds
 python/tests/sounds
 aubio.egg-info
+config.bat
+node_modules

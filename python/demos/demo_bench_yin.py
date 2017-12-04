@@ -1,5 +1,6 @@
 #! /usr/bin/env python
 
+import utils.session
 import numpy as np
 from aubio import pitch
 import pylab as plt
